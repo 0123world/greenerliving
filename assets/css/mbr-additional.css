@@ -3185,7 +3185,7 @@ section.lazy-placeholder:after {
   color: #767676;
 }
 /* Menü mit Sprachumschalter: auf schmalen Desktop-Breiten enger setzen, damit es einzeilig bleibt */
-@media (min-width: 1024px) and (max-width: 1199px) {
+@media (min-width: 1024px) and (max-width: 1279px) {
   .cid-rWmyrerL4K .navbar-nav .nav-link {
     margin-left: 0.3rem !important;
     margin-right: 0.3rem !important;
@@ -3196,5 +3196,23 @@ section.lazy-placeholder:after {
   .cid-rWmyrerL4K .lang-switch .dropdown-menu {
     left: auto;
     right: 0;
+  }
+}
+.cid-uH5pRd2SnX {
+  padding-top: 135px;
+  padding-bottom: 135px;
+  background-color: #ffffff;
+}
+.cid-uH5pRd2SnX P {
+  color: #767676;
+}
+.cid-uH5pRd2SnX H1 {
+  color: #149dcc;
+}
+@media (min-width: 1024px) and (max-width: 1099px) {
+  .cid-rWmyrerL4K .navbar-nav .nav-link {
+    margin-left: 0.2rem !important;
+    margin-right: 0.2rem !important;
+    font-size: 0.85rem;
   }
 }
