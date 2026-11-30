@@ -3184,3 +3184,17 @@ section.lazy-placeholder:after {
 .cid-uG3cK9xPfH P {
   color: #767676;
 }
+/* Menü mit Sprachumschalter: auf schmalen Desktop-Breiten enger setzen, damit es einzeilig bleibt */
+@media (min-width: 1024px) and (max-width: 1199px) {
+  .cid-rWmyrerL4K .navbar-nav .nav-link {
+    margin-left: 0.3rem !important;
+    margin-right: 0.3rem !important;
+    font-size: 0.9rem;
+  }
+}
+@media (min-width: 1024px) {
+  .cid-rWmyrerL4K .lang-switch .dropdown-menu {
+    left: auto;
+    right: 0;
+  }
+}

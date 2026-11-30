@@ -1,0 +1,596 @@
+{
+ "texts": {
+  "Unsere Story": {
+   "it": "La nostra storia",
+   "en": "Our Story"
+  },
+  "Was wir machen": {
+   "it": "Cosa facciamo",
+   "en": "What We Do"
+  },
+  "Wer wir sind": {
+   "it": "Chi siamo",
+   "en": "Who We Are"
+  },
+  "Inspirationen": {
+   "it": "Ispirazioni",
+   "en": "Inspiration"
+  },
+  "Projekt": {
+   "it": "Progetto",
+   "en": "Project"
+  },
+  "Partner": {
+   "en": "Partners"
+  },
+  "Bürgerforschung": {
+   "it": "Citizen Science",
+   "en": "Citizen Science"
+  },
+  "Förderung": {
+   "it": "Finanziamenti",
+   "en": "Funding"
+  },
+  "Deutschland": {
+   "it": "Germania",
+   "en": "Germany"
+  },
+  "Italien": {
+   "it": "Italia",
+   "en": "Italy"
+  },
+  "Mitmachen": {
+   "it": "Partecipa",
+   "en": "Get Involved"
+  },
+  "Wir holen den Wald in die Stadt. Grün + Digital = Smart": {
+   "it": "Portiamo il bosco in città. Verde + Digitale = Smart",
+   "en": "We bring the forest into the city. Green + Digital = Smart"
+  },
+  "Smart City Reallabore die dem Leben dienen. Mit EINEM skalierbaren Projekt 16 der 17 Ziele für die nachhaltige Entwicklung erreichen. Zero CO2 KlimaWaldSiedlungen für mehr Klima- und Pandemieresilienz. Ein ganzheitliches Leuchtturmprojekt im transnationalen Miteinander.": {
+   "it": "Laboratori reali Smart City al servizio della vita. Con UN SOLO progetto scalabile raggiungere 16 dei 17 Obiettivi di sviluppo sostenibile. Insediamenti ClimaBosco a zero CO2 per una maggiore resilienza al clima e alle pandemie. Un progetto faro olistico, costruito insieme oltre i confini nazionali.",
+   "en": "Smart city real-world labs that serve life. Reaching 16 of the 17 Sustainable Development Goals with ONE scalable project. Zero-CO2 climate forest settlements for greater climate and pandemic resilience. A holistic lighthouse project built on transnational cooperation."
+  },
+  "Mehr Infos": {
+   "it": "Maggiori informazioni",
+   "en": "More info"
+  },
+  "Wir holen den Wald in die Stadt: Smart City Reallabore und Zero CO2 KlimaWaldSiedlungen für mehr Klima- und Pandemieresilienz. Grün + Digital = Smart.": {
+   "it": "Portiamo il bosco in città: laboratori reali Smart City e insediamenti ClimaBosco a zero CO2 per una maggiore resilienza al clima e alle pandemie. Verde + Digitale = Smart.",
+   "en": "We bring the forest into the city: smart city real-world labs and zero-CO2 climate forest settlements for greater climate and pandemic resilience. Green + Digital = Smart."
+  },
+  "Green Living – Wir holen den Wald in die Stadt": {
+   "it": "Green Living – Portiamo il bosco in città",
+   "en": "Green Living – We bring the forest into the city"
+  },
+  "Miteinander für Südtirol": {
+   "it": "Insieme per l'Alto Adige",
+   "en": "Together for South Tyrol"
+  },
+  "Stehen Umweltverschmutzung und Biodiversität in Verbindung mit der Verbreitung und Sterblichkeit von COVID-19? Ergebnisse einer viermonatigen globalen Analyse.": {
+   "it": "L'inquinamento ambientale e la biodiversità sono collegati alla diffusione e alla mortalità del COVID-19? Risultati di un'analisi globale di quattro mesi.",
+   "en": "Are environmental pollution and biodiversity linked to the spread and mortality of COVID-19? Results of a four-month global analysis."
+  },
+  "Bürgerforschung – Green Living": {
+   "it": "Resilienza alle pandemie – Green Living",
+   "en": "Pandemic Resilience – Green Living"
+  },
+  "UNSER TEAM": {
+   "it": "IL NOSTRO TEAM",
+   "en": "OUR TEAM"
+  },
+  "Unser Zukunftsbild bis 2030": {
+   "it": "La nostra visione per il 2030",
+   "en": "Our vision for 2030"
+  },
+  "100 Zero CO2 KlimaWaldViertel in den Smart Cities innerhalb der EU.&nbsp;": {
+   "it": "100 quartieri ClimaBosco a zero CO2 nelle Smart City dell'UE.&nbsp;",
+   "en": "100 zero-CO2 climate forest districts in smart cities across the EU.&nbsp;"
+  },
+  "Wir verbinden als smarte Community grün und digital und legen Wert aufs Miteinander. In den Zero CO2 KlimaWaldVierteln entwickeln oder verbessern die Communities neue Lebens- und Wirschaftsweisen. Wir finden somit wichtige Antworten für zukünftige Fragen.": {
+   "it": "Come comunità smart uniamo verde e digitale e diamo valore allo stare insieme. Nei quartieri ClimaBosco a zero CO2 le comunità sviluppano o migliorano nuovi modi di vivere e di fare economia. Troviamo così risposte importanti alle domande del futuro.",
+   "en": "As a smart community we combine green and digital and value togetherness. In the zero-CO2 climate forest districts, communities develop or improve new ways of living and doing business. In this way we find important answers to the questions of the future."
+  },
+  "Mit EINEM Projekt konnten 16 von 17 Zielen für die nachhaltige Entwicklung erreicht werden.": {
+   "it": "Con UN SOLO progetto è stato possibile raggiungere 16 dei 17 Obiettivi di sviluppo sostenibile.",
+   "en": "With ONE project, 16 of the 17 Sustainable Development Goals could be reached."
+  },
+  "Teillösungen des Projektes sind: Zero CO2 Lebensweise, Wald &amp; Food Forests, Permakultur, Bildung, grüne &amp; energieautarke Technologien, Massivholzbauweise, Digitalisierung, Community Building, Kreislaufwirtschaft,&nbsp; und Co-Working.": {
+   "it": "Le soluzioni parziali del progetto sono: stile di vita a zero CO2, bosco e food forest, permacultura, formazione, tecnologie verdi ed energeticamente autosufficienti, costruzione in legno massiccio, digitalizzazione, community building, economia circolare&nbsp; e co-working.",
+   "en": "The project's building blocks are: zero-CO2 living, forest and food forests, permaculture, education, green and energy-self-sufficient technologies, solid timber construction, digitalisation, community building, circular economy&nbsp; and co-working."
+  },
+  "Agiles Projektmanagement": {
+   "it": "Project management agile",
+   "en": "Agile project management"
+  },
+  "Techn. Betriebswirt": {
+   "it": "Tecnico commerciale",
+   "en": "Technical business administrator"
+  },
+  "Smart City Expert (IHK), ang.": {
+   "it": "Smart City Expert (IHK), in formazione",
+   "en": "Smart City Expert (IHK), in training"
+  },
+  "Zert. EU Fördermittel Experte, Referent für nachhaltige Entwicklung": {
+   "it": "Esperto certificato di fondi UE, relatore per lo sviluppo sostenibile",
+   "en": "Certified EU funding expert, speaker on sustainable development"
+  },
+  "Co-Initiator, Projektmanagement": {
+   "it": "Co-iniziatore, project management",
+   "en": "Co-initiator, project management"
+  },
+  "Transformationscoach und Kommunikationstrainer": {
+   "it": "Coach di trasformazione e formatore di comunicazione",
+   "en": "Transformation coach and communication trainer"
+  },
+  "Gründer der ersten veganen Alm in Südtirol. Gründer und Pädagoge der “Schule auf Alm” www.naturheilt.it&nbsp;": {
+   "it": "Fondatore della prima malga vegana in Alto Adige. Fondatore e pedagogo della “Schule auf Alm” www.naturheilt.it&nbsp;",
+   "en": "Founder of the first vegan alpine hut in South Tyrol. Founder and educator of the “Schule auf Alm” www.naturheilt.it&nbsp;"
+  },
+  "Co-Initiator, Kommunikation": {
+   "it": "Co-iniziatore, comunicazione",
+   "en": "Co-initiator, communication"
+  },
+  "Geschäftsführer und technischer Direktor EV Ingenieure &amp; Berater GmbH, Mitentwickler der LinaHaus Massivholzelemente, Baubiologe": {
+   "it": "Amministratore e direttore tecnico di EV Ingenieure &amp; Berater GmbH, co-sviluppatore degli elementi in legno massiccio LinaHaus, bioarchitetto",
+   "en": "Managing director and technical director of EV Ingenieure &amp; Berater GmbH, co-developer of the LinaHaus solid timber elements, building biologist"
+  },
+  "Bauingenieur": {
+   "it": "Ingegnere civile",
+   "en": "Civil engineer"
+  },
+  "Bauer in regenerativer Agrarkultur, Seminargastgeber, Meteorologe, Permakulturpraktiker": {
+   "it": "Agricoltore in agricoltura rigenerativa, ospite di seminari, meteorologo, praticante di permacultura",
+   "en": "Farmer in regenerative agriculture, seminar host, meteorologist, permaculture practitioner"
+  },
+  "Agararwirtschaft": {
+   "it": "Agricoltura",
+   "en": "Agriculture"
+  },
+  "Bachelor in Sozial-und Kulturanthropologie, Jugendmitarbeiterin, Umweltaktivistin, Permakulturistin, Konzeptentwicklung eines Kulturzentrums.": {
+   "it": "Laurea triennale in antropologia sociale e culturale, operatrice giovanile, attivista ambientale, permacultrice, sviluppo del concetto di un centro culturale.",
+   "en": "Bachelor's degree in social and cultural anthropology, youth worker, environmental activist, permaculturist, concept development for a cultural centre."
+  },
+  "Kulturentwicklung": {
+   "it": "Sviluppo culturale",
+   "en": "Cultural development"
+  },
+  "Innovator in der veganen Lebensmittelherstellung, Gastronomie &amp; Gesundheit, Bauingenieur, Geometer, Landwirtschaft": {
+   "it": "Innovatore nella produzione alimentare vegana, gastronomia &amp; salute, ingegnere civile, geometra, agricoltura",
+   "en": "Innovator in vegan food production, gastronomy &amp; health, civil engineer, surveyor, agriculture"
+  },
+  "Manager Öffentliche Verwaltung, Leiter für Land-wirtschaft und Forstwirtschaft": {
+   "it": "Manager della pubblica amministrazione, responsabile per agricoltura e foreste",
+   "en": "Public administration manager, head of agriculture and forestry"
+  },
+  "Netzwerker": {
+   "it": "Networker",
+   "en": "Networker"
+  },
+  "Sozialpädagogin, Yoga Nidra Facilitator, Menstruality Mentor, Einzelbegleitung und Kreise für Frauen und Mädchen; www.naturheilt.it&nbsp;": {
+   "it": "Pedagogista sociale, Yoga Nidra Facilitator, Menstruality Mentor, accompagnamento individuale e cerchi per donne e ragazze; www.naturheilt.it&nbsp;",
+   "en": "Social education worker, Yoga Nidra facilitator, menstruality mentor, one-to-one support and circles for women and girls; www.naturheilt.it&nbsp;"
+  },
+  "Gründer GesundesLeben und des “Permakultur Fruchtgarten Paradies”: Ökolandwirt, Bildung, Vertrieb, Autor; Schiedlberg/AT": {
+   "it": "Fondatore di GesundesLeben e del “Permakultur Fruchtgarten Paradies”: agricoltore biologico, formazione, vendita, autore; Schiedlberg/AT",
+   "en": "Founder of GesundesLeben and of the “Permakultur Fruchtgarten Paradies”: organic farmer, education, sales, author; Schiedlberg/AT"
+  },
+  "Unser Team und unser Zukunftsbild bis 2030: 100 Zero CO2 KlimaWaldViertel in den Smart Cities innerhalb der EU.": {
+   "it": "Il nostro team e la nostra visione per il 2030: 100 quartieri ClimaBosco a zero CO2 nelle Smart City dell'UE.",
+   "en": "Our team and our vision for 2030: 100 zero-CO2 climate forest districts in smart cities across the EU."
+  },
+  "Wer wir sind – Green Living": {
+   "it": "Chi siamo – Green Living",
+   "en": "Who We Are – Green Living"
+  },
+  "Unsere Mission": {
+   "it": "La nostra missione",
+   "en": "Our mission"
+  },
+  "Wir haben uns ins Südtirol kennengelernt und sind eine Gruppe von Change Agents, Macher*innen, Entrepreneure*innen und Bürgerforscher*innen. Wir haben Freude beim Experimentieren und beim Konzepieren von holistischen Zukunftsmodellen die die Bürgerbeteiligung stark fokussiert. Wir haben den Mut für neue Herangehensweisen und suchen nach Partner*innen, die mit uns smarte Living Labs in den Städten entwickeln, wo der technologische Mensch mit der Natur im Einklang ist. Mit unserem jetzigen Konzept können wir 16 von 17 Zielen für die nachhaltige Entwicklung bis 2030 erreichen.": {
+   "it": "Ci siamo conosciuti in Alto Adige e siamo un gruppo di change agent, persone del fare, imprenditrici e imprenditori, cittadine e cittadini ricercatori. Ci piace sperimentare e ideare modelli di futuro olistici che mettono al centro la partecipazione dei cittadini. Abbiamo il coraggio di seguire nuovi approcci e cerchiamo partner che sviluppino con noi living lab smart nelle città, dove l'essere umano tecnologico è in armonia con la natura. Con il nostro concetto attuale possiamo raggiungere 16 dei 17 Obiettivi di sviluppo sostenibile entro il 2030.",
+   "en": "We met in South Tyrol and are a group of change agents, doers, entrepreneurs and citizen scientists. We enjoy experimenting and designing holistic models for the future with a strong focus on citizen participation. We have the courage to try new approaches and are looking for partners to develop smart living labs in cities with us, where technological humans live in harmony with nature. With our current concept we can reach 16 of the 17 Sustainable Development Goals by 2030."
+  },
+  "Unser Zielbild:": {
+   "it": "Il nostro obiettivo:",
+   "en": "Our goal:"
+  },
+  "Eine Zero CO2 KlimaWaldSiedlung, wo sich eine vielfältige Community etabliert, die im Miteinander mit neuen Lebensweisen experimentiert und Best Practice Sharing europaweit lebt.": {
+   "it": "Un insediamento ClimaBosco a zero CO2 in cui si stabilisce una comunità variegata, che sperimenta insieme nuovi modi di vivere e condivide le buone pratiche in tutta Europa.",
+   "en": "A zero-CO2 climate forest settlement where a diverse community takes root, experiments together with new ways of living and shares best practice across Europe."
+  },
+  "Wir holen den Wald in die Stadt und leben die Synthese von Mensch und Natur": {
+   "it": "Portiamo il bosco in città e viviamo la sintesi tra essere umano e natura",
+   "en": "We bring the forest into the city and live the synthesis of people and nature"
+  },
+  "Nach intensiver wissenschaftlicher Recherche steht für uns fest: Wälder in den Städten reduzieren die Feinstaubbelastung. Eine Reduktion der Feinstaub-belastung reduziert das Risiko einer Pandemie. Tiny Forests sind Virenkiller, steigern die Biodiversität, regulieren das Klima und stärken das Wohlbefinden &amp; Gesundheit. Kinder können gesünder aufwachsen.": {
+   "it": "Dopo un'intensa ricerca scientifica per noi è chiaro: i boschi nelle città riducono l'inquinamento da polveri sottili. Ridurre le polveri sottili riduce il rischio di una pandemia. I Tiny Forest eliminano i virus, aumentano la biodiversità, regolano il clima e rafforzano benessere e salute. I bambini possono crescere più sani.",
+   "en": "After intensive scientific research, one thing is clear to us: forests in cities reduce particulate pollution. Reducing particulate pollution reduces the risk of a pandemic. Tiny Forests are virus killers, increase biodiversity, regulate the climate and strengthen wellbeing and health. Children can grow up healthier."
+  },
+  "Wir gehen mutig einen Schritt weiter: Wir haben Cradle2Cradle Massivholzbauweisen entwickelt, die ein Leben im oder am Wald ermöglichen! Warum? Siedlungsflächen sind knapp, gleichzeitig sind Waldlächen kostbar für die Klimaregulation und für die Aufrechterhaltung der grünen Lunge.&nbsp;": {
+   "it": "Facciamo con coraggio un passo in più: abbiamo sviluppato sistemi costruttivi in legno massiccio Cradle2Cradle che permettono di vivere nel bosco o ai suoi margini! Perché? Le aree edificabili sono scarse e, allo stesso tempo, le superfici boschive sono preziose per la regolazione del clima e per mantenere il polmone verde.&nbsp;",
+   "en": "We boldly go one step further: we have developed Cradle2Cradle solid timber construction methods that make it possible to live in or next to the forest! Why? Land for settlements is scarce, while forest areas are precious for regulating the climate and for keeping the green lung alive.&nbsp;"
+  },
+  "Mit der neuen Massivholzbauweise und Architektur erreichen wir die maximale Bodenentsiegelung und energieeffizienz, so dass ein Heizen im Winter kaum noch nötig ist. Gleichzeitig ist Holz biologisch abbaubar, wandelt das Stadtbild ins positive und erhöht die Lebensqualität.": {
+   "it": "Con il nuovo sistema costruttivo in legno massiccio e la nuova architettura otteniamo la massima desigillazione del suolo e la massima efficienza energetica, così che in inverno il riscaldamento è quasi superfluo. Allo stesso tempo il legno è biodegradabile, cambia in positivo il volto della città e aumenta la qualità della vita.",
+   "en": "With the new solid timber construction and architecture we achieve maximum soil unsealing and energy efficiency, so that heating in winter is hardly needed any more. At the same time, wood is biodegradable, changes the cityscape for the better and raises the quality of life."
+  },
+  "Grün + Digital = Smart": {
+   "it": "Verde + Digitale = Smart",
+   "en": "Green + Digital = Smart"
+  },
+  "In der Smart City Charta wird verdeutlicht. dass die Digitalisierung ein Mittel für die Erreichung der 17 Ziele für nachhaltige Entwicklung ist. Wir leben die digitale Transformation mit gesunden Technologien vor. Die kommunale, interkommunale und europaweite Vernetzung in Sachen Bildung, Forschung und Open Data ist uns wichtig.": {
+   "it": "La Smart City Charta chiarisce che la digitalizzazione è un mezzo per raggiungere i 17 Obiettivi di sviluppo sostenibile. Viviamo in prima persona la trasformazione digitale con tecnologie sane. Per noi è importante la messa in rete comunale, intercomunale ed europea in materia di formazione, ricerca e open data.",
+   "en": "The Smart City Charter makes clear that digitalisation is a means of reaching the 17 Sustainable Development Goals. We lead by example in digital transformation with healthy technologies. Municipal, inter-municipal and Europe-wide networking in education, research and open data matters to us."
+  },
+  "Gründen einer Eco Social Community, die durch ihre Lebensweise die Erreichung der&nbsp; 17 Ziele für nachhaltige Entwicklung im Fokus hat": {
+   "it": "Fondare una Eco Social Community che, con il proprio stile di vita, punta a raggiungere i&nbsp; 17 Obiettivi di sviluppo sostenibile",
+   "en": "Founding an Eco Social Community whose way of life is focused on reaching the&nbsp; 17 Sustainable Development Goals"
+  },
+  "Eco Social Community 4.0 Wir wollen eine Community gründen, die mutig und achtsam neue Wege geht und sich ständig weiterbildet. Als digitales und vor Ort Bildungszentrum unterstützen wir mit Best Practice Sharing die Bewusstseinsbildung der Stadt-gesellschaft. Mit CarSharing, eMobility oder autofreien Alternativen gehen wir bewusst den emissionsfreieren Weg.": {
+   "it": "Eco Social Community 4.0 Vogliamo fondare una comunità che percorra nuove strade con coraggio e consapevolezza e che continui a formarsi. Come centro di formazione digitale e in presenza sosteniamo, con la condivisione delle buone pratiche, la sensibilizzazione della società urbana. Con car sharing, mobilità elettrica o alternative senza auto scegliamo consapevolmente la via a minori emissioni.",
+   "en": "Eco Social Community 4.0 We want to found a community that takes new paths with courage and care and never stops learning. As a digital and on-site education centre, we support awareness-raising in urban society through best practice sharing. With car sharing, e-mobility or car-free alternatives we deliberately take the lower-emission path."
+  },
+  "Mitwirkung an Forschungsprojekten. Nutzung emissionsfreier Technologien die dem Leben dienen": {
+   "it": "Partecipazione a progetti di ricerca. Uso di tecnologie a zero emissioni al servizio della vita",
+   "en": "Participation in research projects. Use of emission-free technologies that serve life"
+  },
+  "Wir wollen Living Labs entwickeln, wo Kreisläufe erneuerbarer Energien umgesetzt werden. Ein Teil des Konzeptes ist die Nutzung der Kompostwärme-erzeugung, welche abfallfreie Kreisläufe unterstützt. Gleichzeitig sind wir an weiteren Technologien interessiert, die mindestens 90% recycelt oder upcycelt werden können.": {
+   "it": "Vogliamo sviluppare living lab in cui si realizzano cicli di energie rinnovabili. Una parte del concetto è l'uso del calore prodotto dal compostaggio, che sostiene cicli senza rifiuti. Allo stesso tempo ci interessano altre tecnologie riciclabili o riutilizzabili in modo creativo per almeno il 90%.",
+   "en": "We want to develop living labs where renewable energy cycles are put into practice. One part of the concept is the use of heat from composting, which supports waste-free cycles. We are also interested in further technologies that can be recycled or upcycled by at least 90%."
+  },
+  "Unsere Mission: eine Zero CO2 KlimaWaldSiedlung, in der eine vielfältige Community im Miteinander mit neuen Lebensweisen experimentiert.": {
+   "it": "La nostra missione: un insediamento ClimaBosco a zero CO2 in cui una comunità variegata sperimenta insieme nuovi modi di vivere.",
+   "en": "Our mission: a zero-CO2 climate forest settlement where a diverse community experiments together with new ways of living."
+  },
+  "Was wir machen – Green Living": {
+   "it": "Cosa facciamo – Green Living",
+   "en": "What We Do – Green Living"
+  },
+  "EU Förderprojekt": {
+   "it": "Progetto finanziato dall'UE",
+   "en": "EU-funded project"
+  },
+  "Wir suchen Städte, Partner*innen, Mitmacher*innen, Unterstützer*innen, so dass wir die EU&nbsp; Förderkriterien erfüllen und uns erfolgreich bewerben können. Horizon Europe, LIFE und ESF sind dabei in unserem Fokus, da die EU das transnationale Miteinander fördert. Globale Herausforderungen lassen sich leichter im internationalen Miteinander meistern. Gleichzeitig sind wir auch für nationale Förderungen offen und möchte uns gerne mit den Smart Ciy und Klimaschutz Projekten in Deutschland connecten.&nbsp;": {
+   "it": "Cerchiamo città, partner, persone che partecipino e sostenitori, per soddisfare i criteri di finanziamento dell'UE&nbsp; e candidarci con successo. Puntiamo su Horizon Europe, LIFE e FSE, perché l'UE promuove la cooperazione transnazionale. Le sfide globali si affrontano più facilmente insieme, a livello internazionale. Allo stesso tempo siamo aperti anche a finanziamenti nazionali e vorremmo entrare in contatto con i progetti Smart City e di tutela del clima in Germania.&nbsp;",
+   "en": "We are looking for cities, partners, participants and supporters so that we meet the EU&nbsp; funding criteria and can apply successfully. Our focus is on Horizon Europe, LIFE and the ESF, because the EU promotes transnational cooperation. Global challenges are easier to master by working together internationally. We are also open to national funding and would like to connect with smart city and climate protection projects in Germany.&nbsp;"
+  },
+  "Im Rahmen des Grünen Deals hat sich die EU das Ziel Klima-neutralität bis 2050 gesetzt.": {
+   "it": "Con il Green Deal l'UE si è posta l'obiettivo della neutralità climatica entro il 2050.",
+   "en": "As part of the Green Deal, the EU has set itself the goal of climate neutrality by 2050."
+  },
+  "&nbsp;In der Verordnung zu Horizont Europa wurde festgelegt, dass 35 % der Fördermittel für klimarelevante Forschung vergeben werden sollen.": {
+   "it": "&nbsp;Il regolamento su Orizzonte Europa stabilisce che il 35 % dei fondi sia destinato alla ricerca rilevante per il clima.",
+   "en": "&nbsp;The Horizon Europe regulation stipulates that 35% of the funding is to go to climate-related research."
+  },
+  "EU-Programm für Umwelt- und Klimaschutz LIFE 2021-2027.&nbsp; Saubere Energie und bis 2050 klimaneutral. Föderung der Kreislaufwirtschaft und Erreichung der 17 SDGs": {
+   "it": "Programma UE per l'ambiente e l'azione per il clima LIFE 2021-2027.&nbsp; Energia pulita e neutralità climatica entro il 2050. Promozione dell'economia circolare e raggiungimento dei 17 SDG",
+   "en": "EU programme for the environment and climate action LIFE 2021-2027.&nbsp; Clean energy and climate-neutral by 2050. Promoting the circular economy and reaching the 17 SDGs"
+  },
+  "Hauptziel ist ein sozialeres Europa. Der ESF investiert vor Ort in solche Maßnahmen und unterstützt Menschen bei der Bewältigung wirtschaftlicher und sozialer Herausforderungen.": {
+   "it": "L'obiettivo principale è un'Europa più sociale. Il FSE investe sul territorio in misure di questo tipo e sostiene le persone nell'affrontare le sfide economiche e sociali.",
+   "en": "The main goal is a more social Europe. The ESF invests locally in such measures and supports people in coping with economic and social challenges."
+  },
+  "Smart City Förderprojekte": {
+   "it": "Progetti di finanziamento Smart City",
+   "en": "Smart city funding projects"
+  },
+  "Kommunen stehen vor der Herausforderung, dass die Digitalisierung im Sinne einer nachhaltigen und integrierten Stadtentwicklung strategisch und am Wohl der Bürger*innen ausgerichtet wird.": {
+   "it": "I comuni devono fare in modo che la digitalizzazione sia orientata in modo strategico a uno sviluppo urbano sostenibile e integrato e al bene delle cittadine e dei cittadini.",
+   "en": "Municipalities face the challenge of aligning digitalisation strategically with sustainable, integrated urban development and with the wellbeing of their citizens."
+  },
+  "Kontakt": {
+   "it": "Contatto",
+   "en": "Contact"
+  },
+  "Mobil": {
+   "it": "Cellulare",
+   "en": "Mobile"
+  },
+  "Alexander Bisan, Deutschnofen": {
+   "it": "Alexander Bisan, Nova Ponente",
+   "en": "Alexander Bisan, Deutschnofen"
+  },
+  "EU Förderprojekt: Wir suchen Städte, Partner*innen, Mitmacher*innen und Unterstützer*innen. Kontakt in Deutschland und Italien.": {
+   "it": "Progetto finanziato dall'UE: cerchiamo città, partner, persone che partecipino e sostenitori. Contatti in Germania e in Italia.",
+   "en": "EU-funded project: we are looking for cities, partners, participants and supporters. Contacts in Germany and Italy."
+  },
+  "Mitmachen – Green Living": {
+   "it": "Partecipa – Green Living",
+   "en": "Get Involved – Green Living"
+  },
+  "BAUEN MIT MASSIVHOLZ": {
+   "it": "COSTRUIRE CON IL LEGNO MASSICCIO",
+   "en": "BUILDING WITH SOLID TIMBER"
+  },
+  "Das LinaHaus kommt dank des innovativen Umgangs mit Massivholz ganz ohne zusätzliche Dämmschichten aus: Erleben Sie ein Haus ohne Folien, ohne Klebstoffe, ohne zusätzliche Wärmedämmung.": {
+   "it": "Grazie all'uso innovativo del legno massiccio, la LinaHaus non ha bisogno di strati isolanti aggiuntivi: scoprite una casa senza teli, senza colle, senza isolamento termico aggiuntivo.",
+   "en": "Thanks to its innovative use of solid timber, the LinaHaus needs no additional insulation layers: experience a house without membranes, without adhesives, without extra thermal insulation."
+  },
+  "Mehr Info": {
+   "it": "Maggiori informazioni",
+   "en": "More info"
+  },
+  "BioLogik-Systems ist Pionier in Kompost-Wärmerückgewinnungs Systemen und entwickelt Technologien, die nach dem Prinzip der Kreislaufwirtschaft funktionieren.&nbsp; Das BioHeat System wandelt Bioabfälle in Humus und Heizwärme um.": {
+   "it": "BioLogik-Systems è pioniere nei sistemi di recupero del calore dal compost e sviluppa tecnologie che funzionano secondo il principio dell'economia circolare.&nbsp; Il sistema BioHeat trasforma i rifiuti organici in humus e calore per il riscaldamento.",
+   "en": "BioLogik-Systems is a pioneer in compost heat recovery systems and develops technologies that work on the circular economy principle.&nbsp; The BioHeat system turns organic waste into humus and heating energy."
+  },
+  "Peter Pichler Architekten": {
+   "it": "Peter Pichler Architecture",
+   "en": "Peter Pichler Architecture"
+  },
+  "Der Herr der Baumkronen": {
+   "it": "Il signore delle chiome",
+   "en": "The lord of the treetops"
+  },
+  "Eigentlich wollte Peter Pichler bloß einen Wettbewerb gewinnen – aber jetzt baut der Mailänder Architekt spektakuläre Baumhaus-Anlagen in den USA und in Kitzbühel.": {
+   "it": "In realtà Peter Pichler voleva solo vincere un concorso – ma ora l'architetto milanese costruisce spettacolari complessi di case sugli alberi negli Stati Uniti e a Kitzbühel.",
+   "en": "Peter Pichler really only wanted to win a competition – but now the Milan-based architect is building spectacular treehouse resorts in the USA and in Kitzbühel."
+  },
+  "Unsere Partner: LinaHAUS (Bauen mit Massivholz), BioLogik Systems (Kompost-Wärmerückgewinnung) und Peter Pichler Architekten.": {
+   "it": "I nostri partner: LinaHAUS (costruire con il legno massiccio), BioLogik Systems (recupero del calore dal compost) e Peter Pichler Architecture.",
+   "en": "Our partners: LinaHAUS (building with solid timber), BioLogik Systems (compost heat recovery) and Peter Pichler Architecture."
+  },
+  "Partner – Green Living": {
+   "en": "Partners – Green Living"
+  },
+  "MEHR INFO": {
+   "it": "MAGGIORI INFORMAZIONI",
+   "en": "MORE INFO"
+  },
+  "Inspirationen für das Wohnen im Wald: Baumhäuser und Architektur im Einklang mit der Natur.": {
+   "it": "Ispirazioni per abitare nel bosco: case sugli alberi e architettura in armonia con la natura.",
+   "en": "Inspiration for living in the forest: treehouses and architecture in harmony with nature."
+  },
+  "Inspirationen – Green Living": {
+   "it": "Ispirazioni – Green Living",
+   "en": "Inspiration – Green Living"
+  },
+  "Smart City Reallabore, die die innovative Synthese von Tiny Climate Forests und Zero CO2 Siedlungen realisieren. Das Fundament wird mit diesen Teilprojekten gebildet:": {
+   "it": "Laboratori reali Smart City che realizzano la sintesi innovativa tra Tiny Climate Forest e insediamenti a zero CO2. Le fondamenta sono costituite da questi sottoprogetti:",
+   "en": "Smart city real-world labs that realise the innovative synthesis of Tiny Climate Forests and zero-CO2 settlements. The foundation is formed by these sub-projects:"
+  },
+  "Wir verbinden Smart City direkt mit Klimaschutz und holen den Wald in die Quartiere. Tiny Forests wachsen 10x so schnell wie herkömmliche Wälder und bieten eine schnelle Lösung für die Stärkung der grünen Lunge der Stadt und des Wasserkreislauf. Gleichzeitig wird die Biodiversität und Lebensqualität dank des&nbsp; virenschützenden und immunstärkenden Grünklimas erhöht. On Top werden die kosten Böden vor Erosion und Bodenversiegelung geschützt.": {
+   "it": "Colleghiamo direttamente la Smart City alla tutela del clima e portiamo il bosco nei quartieri. I Tiny Forest crescono 10 volte più velocemente dei boschi tradizionali e offrono una soluzione rapida per rafforzare il polmone verde della città e il ciclo dell'acqua. Allo stesso tempo aumentano la biodiversità e la qualità della vita, grazie a un clima verde&nbsp; che protegge dai virus e rafforza il sistema immunitario. Inoltre i suoli preziosi vengono protetti dall'erosione e dall'impermeabilizzazione.",
+   "en": "We link the smart city directly with climate protection and bring the forest into the neighbourhoods. Tiny Forests grow 10 times as fast as conventional forests and offer a quick way to strengthen the city's green lung and its water cycle. At the same time, biodiversity and quality of life increase thanks to the&nbsp; virus-protecting and immune-boosting green climate. On top of that, precious soils are protected from erosion and sealing."
+  },
+  "Previous": {
+   "it": "Precedente"
+  },
+  "Next": {
+   "it": "Successivo"
+  },
+  "MOMENT MAL: LECHZEN STÄDTE NICHT NACH WOHNRAUM STATT BÄUMEN?": {
+   "it": "UN MOMENTO: LE CITTÀ NON HANNO SETE DI ALLOGGI PIÙ CHE DI ALBERI?",
+   "en": "HANG ON: AREN'T CITIES CRYING OUT FOR HOUSING RATHER THAN TREES?"
+  },
+  "Innovative Tiny Forest mit waldtauglichen Wohnbauformen. Ja es klingt crazy. Wir wollen nicht nur den Wald als Klima- und Gesundheitsschützer*in in die Stadt holen sondern auch das Experiment wagen \"Mensch als Teil der Waldnatur\".&nbsp;": {
+   "it": "Tiny Forest innovativi con forme abitative adatte al bosco. Sì, sembra una follia. Non vogliamo solo portare in città il bosco come protettore del clima e della salute, ma anche tentare l'esperimento \"l'essere umano come parte della natura del bosco\".&nbsp;",
+   "en": "Innovative Tiny Forests with forms of housing suited to the forest. Yes, it sounds crazy. We not only want to bring the forest into the city as a guardian of climate and health, but also dare the experiment \"humans as part of forest nature\".&nbsp;"
+  },
+  "Ein Teil der Lösung sind neue Massivholzbauweisen mit minimalbodeninvasiver und bodenentsiegelter Architektur die im Winter wärmen und im Sommer stromfrei kühlen. Damit das Ökosystem im Gleichgewicht bleibt werden effiziente und emissionsfreie erneuerbare Energien sowie grünen Technologien genutzt.&nbsp;": {
+   "it": "Una parte della soluzione sono nuovi sistemi costruttivi in legno massiccio, con un'architettura che incide il meno possibile sul suolo e non lo impermeabilizza, che riscaldano d'inverno e rinfrescano d'estate senza elettricità. Perché l'ecosistema resti in equilibrio si usano energie rinnovabili efficienti e a zero emissioni e tecnologie verdi.&nbsp;",
+   "en": "Part of the solution is new solid timber construction with architecture that disturbs the ground as little as possible and leaves it unsealed, keeping homes warm in winter and cool in summer without electricity. To keep the ecosystem in balance, efficient and emission-free renewable energies and green technologies are used.&nbsp;"
+  },
+  "Regional- und Selbstversorgung mittels Food Forest und Permakulturgärten.": {
+   "it": "Approvvigionamento regionale e autosufficienza con food forest e orti in permacultura.",
+   "en": "Regional supply and self-sufficiency through food forests and permaculture gardens."
+  },
+  "Inspiration: Im Schatten eines Baumes sitzen, je nach Jahreszeit Nüsse knacken oder Bucheckern, Himbeeren naschen oder Brombeeren - klingt idyllisch, ist aber in Großstädten meistens Essig. Abgesehen davon, dass viele in der Stadt kaum noch wissen, dass man Bucheckern essen kann. Aber genau das könnte sich ändern, nicht von heute auf morgen, sondern im Laufe der Zeit. Die Uni Potsdam begleitet genau das wissenschaftlich auf einem Gelände im Süden Berlins. Das Pilotprojekt arbeitet mit Freiwilligen, begleitet von der Potsdamer Umweltwissenschaftlerin Jennifer Schulz. Der künftige Waldgarten ist etwa 5.000 Quadratmeter groß und soll langfristig über mehrere Jahrzehnte beackert werden.": {
+   "it": "Ispirazione: sedersi all'ombra di un albero e, a seconda della stagione, schiacciare noci o faggiole, piluccare lamponi o more – sembra idilliaco, ma nelle grandi città di solito è impossibile. Senza contare che in città molti non sanno quasi più che le faggiole si possono mangiare. Ma proprio questo potrebbe cambiare, non dall'oggi al domani, ma con il tempo. L'Università di Potsdam accompagna scientificamente proprio questo su un terreno a sud di Berlino. Il progetto pilota lavora con volontari, seguiti dalla scienziata ambientale di Potsdam Jennifer Schulz. Il futuro giardino-bosco misura circa 5.000 metri quadrati e sarà coltivato a lungo termine, per diversi decenni.",
+   "en": "Inspiration: sitting in the shade of a tree and, depending on the season, cracking nuts or beechnuts, nibbling raspberries or blackberries – it sounds idyllic, but in big cities it is usually out of the question. Quite apart from the fact that many city dwellers hardly know any more that beechnuts are edible. But exactly that could change, not overnight, but over time. The University of Potsdam is providing scientific support for just this on a site in the south of Berlin. The pilot project works with volunteers, supported by Potsdam environmental scientist Jennifer Schulz. The future forest garden covers about 5,000 square metres and is to be cultivated over several decades."
+  },
+  "Digitalisierung. Grün + Digital = Smart": {
+   "it": "Digitalizzazione. Verde + Digitale = Smart",
+   "en": "Digitalisation. Green + Digital = Smart"
+  },
+  "Die digitale Vernetzung ist enorm wichtig für Bildung, Mobilität, Erfassung von Klima- und Umweltdaten sowie für die Nutzung der öffentlichen Bürgerservices. Gleichzeitig ermöglicht die Digitalisierung die Wissensvermittlung und das Datensharing als Garant für den Projekterfolg in Kooperation mit der Forschung. Dabei sehen wir die Digitalisierung als gesellschaftliche Herausforderung, sodass wir mit diesem Projekt ein Zeichen setzen, dass Grün + Digital holistische Antworten auf zukünftige Fragen möglicher machen.": {
+   "it": "La connessione digitale è enormemente importante per la formazione, la mobilità, la raccolta di dati climatici e ambientali e l'uso dei servizi pubblici per i cittadini. Allo stesso tempo la digitalizzazione rende possibili la trasmissione del sapere e la condivisione dei dati, garanzia del successo del progetto in cooperazione con la ricerca. Vediamo la digitalizzazione come una sfida per la società: con questo progetto vogliamo dare un segnale che Verde + Digitale rendono più possibili risposte olistiche alle domande del futuro.",
+   "en": "Digital connectivity is enormously important for education, mobility, the collection of climate and environmental data and the use of public services for citizens. At the same time, digitalisation enables knowledge transfer and data sharing, which underpin the project's success in cooperation with research. We see digitalisation as a challenge for society, so with this project we want to send a signal that Green + Digital make holistic answers to future questions more possible."
+  },
+  "Zero CO2 KlimaWaldSiedlung Community Building": {
+   "it": "Insediamento ClimaBosco a zero CO2 – Community Building",
+   "en": "Zero-CO2 climate forest settlement – community building"
+  },
+  "Wer möchte in das Quartier ziehen und mitexperimentieren? Diese Reallabore sind mehr als Ökosiedlungen. Es geht um das innovative Miteinander wo möglichst emissionsfrei die Kreislaufökonomie gelebt wird. Das übergeordente Ziel ist die Erreichung der 17 SDGs. Dafür etablieren wir Bildungsstätte u.a. mit dem Ziel der öffentlichen Nachhaltigkeitsbewusstseinsbildung. Weitere Ideen sind Tiny Forest Waldkindergärten, Co-Working Space, CarSharing und die Implementierung von Smart Energy Grids.": {
+   "it": "Chi vuole trasferirsi nel quartiere e sperimentare con noi? Questi laboratori reali sono più che ecoquartieri. Si tratta di uno stare insieme innovativo, in cui si vive l'economia circolare con il minor numero possibile di emissioni. L'obiettivo generale è il raggiungimento dei 17 SDG. Per questo creiamo luoghi di formazione, tra l'altro con l'obiettivo di sensibilizzare il pubblico alla sostenibilità. Altre idee sono asili nel bosco nei Tiny Forest, spazi di co-working, car sharing e la realizzazione di smart energy grid.",
+   "en": "Who would like to move into the district and experiment with us? These real-world labs are more than eco-settlements. They are about an innovative way of living together in which the circular economy is practised with as few emissions as possible. The overarching goal is to reach the 17 SDGs. To this end we are setting up places of learning, among other things to raise public awareness of sustainability. Further ideas are Tiny Forest kindergartens, a co-working space, car sharing and the implementation of smart energy grids."
+  },
+  "Smart City Reallabore, die die Synthese von Tiny Climate Forests und Zero CO2 Siedlungen realisieren: die Teilprojekte im Überblick.": {
+   "it": "Laboratori reali Smart City che realizzano la sintesi tra Tiny Climate Forest e insediamenti a zero CO2: i sottoprogetti in sintesi.",
+   "en": "Smart city real-world labs that realise the synthesis of Tiny Climate Forests and zero-CO2 settlements: the sub-projects at a glance."
+  },
+  "Projekt – Green Living": {
+   "it": "Progetto – Green Living",
+   "en": "Project – Green Living"
+  },
+  "Wir forschen für unsere und für die Zukunft unserer Kinder": {
+   "it": "Facciamo ricerca per il nostro futuro e per quello dei nostri figli",
+   "en": "We do research for our future and our children's future"
+  },
+  "Wir stellen uns die Frage \"Wie wichtig sind saubere Luft, Wasser und ein fruchtbarer Boden sowie ein förderliches Miteinander als Basis für eine Zukunft in die man gerne auf- oder weiterwachsen möchte?\"": {
+   "it": "Ci poniamo la domanda: \"Quanto sono importanti aria pulita, acqua e un suolo fertile, insieme a uno stare insieme costruttivo, come base per un futuro in cui si ha voglia di crescere?\"",
+   "en": "We ask ourselves: \"How important are clean air, water and fertile soil, together with a supportive community, as the basis for a future people want to grow up and grow in?\""
+  },
+  "Unsere Wissensdatenbanken und Tools sind PubMed, ResearchGate, Copernicus \"Europe's Eyes on Earth\", das \"Earth Nullschool Project\" sowie der freundliche und hilfsbereite Kontakt mit: EURAC Research, dem Jülicher Forschungszentrum, dem Fraunhofer Institut sowie mit Entwicklern von Lösungen für eine Zukunft auf die wir uns freuen.": {
+   "it": "Le nostre banche dati e i nostri strumenti sono PubMed, ResearchGate, Copernicus \"Europe's Eyes on Earth\", l'\"Earth Nullschool Project\" e il contatto cordiale e disponibile con: EURAC Research, il Centro di ricerca di Jülich, l'Istituto Fraunhofer e con chi sviluppa soluzioni per un futuro che aspettiamo con gioia.",
+   "en": "Our knowledge databases and tools are PubMed, ResearchGate, Copernicus \"Europe's Eyes on Earth\", the \"Earth Nullschool Project\" and the friendly and helpful contact with: EURAC Research, Forschungszentrum Jülich, the Fraunhofer Institute and developers of solutions for a future we look forward to."
+  },
+  "Pandemie&shy;resilienz": {
+   "it": "Resilienza alle pandemie",
+   "en": "Pandemic resilience"
+  },
+  "Stehen Umwelt&shy;verschmutzung und Biodiversität in Verbindung mit Pandemien?": {
+   "it": "Inquinamento ambientale e biodiversità sono collegati alle pandemie?",
+   "en": "Are environmental pollution and biodiversity linked to pandemics?"
+  },
+  "Mehr": {
+   "it": "Scopri di più",
+   "en": "More"
+  },
+  "Luft&shy;qualität": {
+   "it": "Qualità dell'aria",
+   "en": "Air quality"
+  },
+  "Wie viel Feinstaub liegt in unserer Luft? Mit selbst gebauten Sensoren messen Bürge&shy;rinnen und Bürger vor der eigenen Haus&shy;tür und teilen ihre Daten offen.": {
+   "it": "Quante polveri sottili ci sono nella nostra aria? Con sensori costruiti da sé, cittadine e cittadini misurano davanti alla porta di casa e condividono i dati apertamente.",
+   "en": "How much particulate matter is in our air? With self-built sensors, citizens measure right outside their front door and share their data openly."
+  },
+  "Arten&shy;vielfalt": {
+   "it": "Bio&shy;diversità",
+   "en": "Bio&shy;diversity"
+  },
+  "Welche Pflanzen wachsen in Stadt und Wald? Wer sie per App bestimmt und seine Beobach&shy;tungen speichert, liefert Daten für die Forschung.": {
+   "it": "Quali piante crescono in città e nel bosco? Chi le identifica con un'app e salva le proprie osservazioni fornisce dati alla ricerca.",
+   "en": "Which plants grow in the city and the forest? Anyone who identifies them with an app and saves their observations provides data for research."
+  },
+  "Was leisten Mini-Wälder für Stadt&shy;klima, Boden und Arten&shy;vielfalt? Freiwillige messen Baum&shy;wachstum, Tempe&shy;ratur und Insekten.": {
+   "it": "Che cosa fanno i mini-boschi per il clima urbano, il suolo e la biodiversità? I volontari misurano la crescita degli alberi, la temperatura e gli insetti.",
+   "en": "What do mini-forests do for urban climate, soil and biodiversity? Volunteers measure tree growth, temperature and insects."
+  },
+  "Wir forschen für unsere Zukunft und die Zukunft unserer Kinder: saubere Luft, Wasser, fruchtbarer Boden und ein förderliches Miteinander.": {
+   "it": "Facciamo ricerca per il nostro futuro e per quello dei nostri figli: aria pulita, acqua, suolo fertile e uno stare insieme costruttivo.",
+   "en": "We do research for our future and our children's future: clean air, water, fertile soil and a supportive community."
+  },
+  "Forschung – Green Living": {
+   "it": "Citizen Science – Green Living",
+   "en": "Citizen Science – Green Living"
+  },
+  "Von Düsseldorf nach Südtirol, vom ersten ehrenamtlichen Miteinander, dem Ruf der Natur und der Geburt der Idee": {
+   "it": "Da Düsseldorf all'Alto Adige: dal primo impegno volontario insieme, al richiamo della natura e alla nascita dell'idea",
+   "en": "From Düsseldorf to South Tyrol: from the first volunteering together, the call of nature and the birth of the idea"
+  },
+  "Die Geschichte von Freunden und von Menschen die intensiv mitanpacken bei der Realisierung der ersten von 100 europaweiten pandemie- und klimaresilienten Zero CO2 KlimaWald Siedlungen für eine nachhaltige Zukunft, wo Technologien und das soziale Miteinander im Einklang mit der Natur sind.": {
+   "it": "La storia di amici e di persone che si impegnano a fondo per realizzare il primo di 100 insediamenti ClimaBosco a zero CO2 in tutta Europa, resilienti alle pandemie e al clima, per un futuro sostenibile in cui le tecnologie e la vita sociale sono in armonia con la natura.",
+   "en": "The story of friends and of people who are working hard to realise the first of 100 pandemic- and climate-resilient zero-CO2 climate forest settlements across Europe, for a sustainable future in which technologies and community life are in harmony with nature."
+  },
+  "2016 startete Christian von Düsseldorf u. a. mit den Südtirolern Alexander Bisan, Alexander Dangl, Anna Matteazzi, Brigitte Ennemoser, Martina Egger und Philipp Schraut, die ehrenamtliche Initiative \"barfuß durchs Leben\", welche dank der Unterstützung der Familie Erlacher und dem Hochganghaus sowie dank der Petersberger Leger Alm mit Simone Lechner und Alexander Bisan, sich seitdem mit Charity Kreiskulturevents im Bereich der Natur-, Wildnis, und Erlebnispädagogik für die Förderung von Waldkindergärten, für die Gemeinwohlökonomie sowie für die naturnahe Bildung für Kinder und Familien einsetzt.": {
+   "it": "Nel 2016 Christian, da Düsseldorf, ha avviato tra gli altri con gli altoatesini Alexander Bisan, Alexander Dangl, Anna Matteazzi, Brigitte Ennemoser, Martina Egger e Philipp Schraut l'iniziativa di volontariato \"barfuß durchs Leben\" (a piedi nudi nella vita). Grazie al sostegno della famiglia Erlacher e del rifugio Hochganghaus, e grazie alla Petersberger Leger Alm con Simone Lechner e Alexander Bisan, da allora l'iniziativa si impegna, con eventi culturali di beneficenza in cerchio nell'ambito della pedagogia della natura, della wilderness e dell'esperienza, per la promozione degli asili nel bosco, per l'economia del bene comune e per un'educazione vicina alla natura per bambini e famiglie.",
+   "en": "In 2016 Christian, from Düsseldorf, together with South Tyroleans Alexander Bisan, Alexander Dangl, Anna Matteazzi, Brigitte Ennemoser, Martina Egger, Philipp Schraut and others, started the volunteer initiative \"barfuß durchs Leben\" (barefoot through life). Thanks to the support of the Erlacher family and the Hochganghaus, and thanks to the Petersberger Leger Alm with Simone Lechner and Alexander Bisan, it has since been using charity circle-culture events in nature, wilderness and experiential education to promote forest kindergartens, the economy for the common good and nature-based education for children and families."
+  },
+  "Der Gedanke der uns dabei trägt ist, das wir gerne die Veränderung vorleben, welche wir uns dauerhaft wünschen. Wenn sich jede*r Bürger*in einmal oder zweimal im Jahr ehrenamtlich sozial und naturverbunden engagieren würde, dann geht es schneller und besser bei der nachhaltigen Zukunftsgestaltung voran.": {
+   "it": "Il pensiero che ci sostiene è che vogliamo vivere in prima persona il cambiamento che desideriamo in modo duraturo. Se ogni cittadina e ogni cittadino si impegnasse una o due volte l'anno come volontario, nel sociale e a contatto con la natura, la costruzione di un futuro sostenibile procederebbe più velocemente e meglio.",
+   "en": "The thought that carries us is that we want to live the change we wish to see for the long term. If every citizen volunteered once or twice a year, socially and close to nature, shaping a sustainable future would move faster and better."
+  },
+  "Als dann Mai 2018 Alexander und Simone die Petersberger Leger Alm, welche die erste vegan/vegetarische Bewirtschaftung im ganzen südtiroler Alpenland darstellte, wegen des auslaufenden Pachtvertrags abgeben mussten, fehlte ein Ort wo Dozenten jedweder Kultur oder Herkunft, miteinander co-kreativ Workshops, Seminare, Naturerlebnisse oder Abenteuercamps für Schulklassen entwickeln und durchführen konnten.&nbsp;": {
+   "it": "Quando poi, nel maggio 2018, Alexander e Simone hanno dovuto lasciare la Petersberger Leger Alm – la prima malga a gestione vegana/vegetariana di tutto l'arco alpino altoatesino – per la scadenza del contratto di affitto, è venuto a mancare un luogo in cui docenti di ogni cultura e provenienza potessero sviluppare e condurre insieme, in modo co-creativo, workshop, seminari, esperienze nella natura o campi avventura per classi scolastiche.&nbsp;",
+   "en": "When, in May 2018, Alexander and Simone had to give up the Petersberger Leger Alm – the first vegan/vegetarian-run alpine hut in the whole of South Tyrol – because the lease was ending, there was no longer a place where teachers of any culture or origin could co-creatively develop and run workshops, seminars, nature experiences or adventure camps for school classes.&nbsp;"
+  },
+  "Von Düsseldorf nach Südtirol: vom ersten ehrenamtlichen Miteinander, dem Ruf der Natur und der Geburt der Idee.": {
+   "it": "Da Düsseldorf all'Alto Adige: dal primo impegno volontario insieme, al richiamo della natura e alla nascita dell'idea.",
+   "en": "From Düsseldorf to South Tyrol: from the first volunteering together, the call of nature and the birth of the idea."
+  },
+  "Unsere Story – Green Living": {
+   "it": "La nostra storia – Green Living",
+   "en": "Our Story – Green Living"
+  },
+  "Förderung für Wald, Klima und Stadt": {
+   "it": "Finanziamenti per bosco, clima e città",
+   "en": "Funding for forest, climate and city"
+  },
+  "Diese Förder&shy;programme passen zu unserem Vorhaben, den Wald in die Stadt zu holen und klima&shy;resiliente Siedlungen in Holz&shy;bauweise zu schaffen. Je nach Programm richten sie sich an Kommunen, Bauherren, Vereine, Unternehmen oder Forschungs&shy;einrichtungen.": {
+   "it": "Questi programmi di finanziamento sono adatti al nostro progetto di portare il bosco in città e di creare insediamenti in legno resilienti al clima. A seconda del programma si rivolgono a comuni, committenti, associazioni, imprese o enti di ricerca.",
+   "en": "These funding programmes fit our plan to bring the forest into the city and create climate-resilient timber-built settlements. Depending on the programme, they are aimed at municipalities, building owners, associations, companies or research institutions."
+  },
+  "Stand: November 2026. Förder&shy;sätze und Bedingungen können sich ändern – verbindlich sind die Angaben der Fördergeber.": {
+   "it": "Aggiornamento: novembre 2026. Aliquote e condizioni possono cambiare – fanno fede le indicazioni degli enti finanziatori.",
+   "en": "As of November 2026. Funding rates and conditions may change – the funders' own information is authoritative."
+  },
+  "EU-Programm LIFE": {
+   "it": "Programma UE LIFE",
+   "en": "EU LIFE programme"
+  },
+  "Europa&shy;weit: fördert Projekte zu Natur und Bio&shy;diversität, Kreislauf&shy;wirtschaft, Klima&shy;schutz und Klima&shy;anpassung. Bewerben können sich öffentliche und private Einrich&shy;tungen in der EU.": {
+   "it": "In tutta Europa: finanzia progetti su natura e biodiversità, economia circolare, mitigazione e adattamento climatico. Possono candidarsi enti pubblici e privati dell'UE.",
+   "en": "Europe-wide: funds projects on nature and biodiversity, circular economy, climate mitigation and climate adaptation. Public and private bodies in the EU can apply."
+  },
+  "Natürlicher Klima&shy;schutz": {
+   "it": "Protezione naturale del clima",
+   "en": "Natural climate protection"
+  },
+  "Deutschland, KfW-Zuschuss 444: Kommunen erhalten 50 bis 80&nbsp;% der Kosten, wenn sie Grün&shy;flächen schaffen, Flächen entsiegeln und die Arten&shy;vielfalt fördern.": {
+   "it": "Germania, contributo KfW 444: i comuni ricevono dal 50 all'80&nbsp;% dei costi se creano aree verdi, desigillano superfici e promuovono la biodiversità.",
+   "en": "Germany, KfW grant 444: municipalities receive 50 to 80% of the costs when they create green spaces, unseal surfaces and promote biodiversity."
+  },
+  "DBU-Projekt&shy;förderung": {
+   "it": "Finanzia&shy;mento progetti DBU",
+   "en": "DBU project funding"
+  },
+  "Deutschland: Die Deutsche Bundes&shy;stiftung Umwelt fördert innovative Umwelt&shy;projekte, etwa zu klima- und ressourcen&shy;schonendem Bauen – in der Regel mit 50&nbsp;% der Kosten.": {
+   "it": "Germania: la Fondazione federale tedesca per l'ambiente (DBU) finanzia progetti ambientali innovativi, ad esempio per un'edilizia rispettosa del clima e delle risorse – di norma con il 50&nbsp;% dei costi.",
+   "en": "Germany: the German Federal Environmental Foundation (DBU) funds innovative environmental projects, for example on climate- and resource-friendly building – usually with 50% of the costs."
+  },
+  "Klima&shy;freundlicher Neubau": {
+   "it": "Nuove costruzioni rispettose del clima",
+   "en": "Climate-friendly new build"
+  },
+  "Deutschland, KfW-Kredit 297/298: bis zu 100.000 Euro je Wohn&shy;einheit für klima&shy;freundliche Wohn&shy;gebäude, mit Qualitäts&shy;siegel Nachhaltiges Gebäude bis zu 150.000 Euro.": {
+   "it": "Germania, credito KfW 297/298: fino a 100.000 euro per unità abitativa per edifici residenziali rispettosi del clima, fino a 150.000 euro con il marchio di qualità per edifici sostenibili (QNG).",
+   "en": "Germany, KfW loan 297/298: up to €100,000 per dwelling for climate-friendly residential buildings, up to €150,000 with the Sustainable Building quality seal (QNG)."
+  },
+  "Förderprogramme für Stadtgrün, Klimaanpassung und klimafreundliches Bauen, die zum Projekt Green Living passen.": {
+   "it": "Programmi di finanziamento per verde urbano, adattamento climatico ed edilizia rispettosa del clima, adatti al progetto Green Living.",
+   "en": "Funding programmes for urban greening, climate adaptation and climate-friendly building that fit the Green Living project."
+  },
+  "Förderung – Green Living": {
+   "it": "Finanziamenti Germania – Green Living",
+   "en": "Funding Germany – Green Living"
+  },
+  "Förderung in Südtirol und Italien": {
+   "it": "Finanziamenti in Alto Adige e in Italia",
+   "en": "Funding in South Tyrol and Italy"
+  },
+  "Diese Förder&shy;programme kommen für ein Projekt in Südtirol in Frage: vom grenz&shy;über&shy;schreitenden EU-Programm über die Förderung des Landes bis zum staatlichen Anreiz für klima&shy;freundliche Gebäude.": {
+   "it": "Questi programmi di finanziamento possono essere adatti a un progetto in Alto Adige: dal programma UE transfrontaliero ai contributi della Provincia, fino all'incentivo statale per edifici rispettosi del clima.",
+   "en": "These funding programmes are options for a project in South Tyrol: from the cross-border EU programme and provincial funding to the national incentive for climate-friendly buildings."
+  },
+  "Stand: November 2026. Förder&shy;sätze, Fristen und Bedingungen können sich ändern – verbindlich sind die Angaben der Fördergeber.": {
+   "it": "Aggiornamento: novembre 2026. Aliquote, scadenze e condizioni possono cambiare – fanno fede le indicazioni degli enti finanziatori.",
+   "en": "As of November 2026. Funding rates, deadlines and conditions may change – the funders' own information is authoritative."
+  },
+  "Interreg Italien-Österreich": {
+   "it": "Interreg Italia-Austria",
+   "en": "Interreg Italy-Austria"
+  },
+  "Grenz&shy;über&shy;schreitend: Südtirol, Venetien, Friaul-Julisch Venetien, Tirol, Salzburg und Kärnten. Fördert u.&nbsp;a. Klima&shy;anpassung, biologische Vielfalt und grüne Infra&shy;struktur – auch in Städten.": {
+   "it": "Transfrontaliero: Alto Adige, Veneto, Friuli Venezia Giulia, Tirolo, Salisburgo e Carinzia. Finanzia tra l'altro adattamento climatico, biodiversità e infrastrutture verdi – anche nelle città.",
+   "en": "Cross-border: South Tyrol, Veneto, Friuli Venezia Giulia, Tyrol, Salzburg and Carinthia. Funds climate adaptation, biodiversity and green infrastructure, among other things – in cities too."
+  },
+  "EFRE Südtirol 2021–2027": {
+   "it": "FESR Alto Adige 2021–2027",
+   "en": "ERDF South Tyrol 2021–2027"
+  },
+  "Südtirol: Der Europäische Fonds für regionale Entwicklung stellt rund 246 Millionen Euro bereit, u.&nbsp;a. für Forschung und Innovation sowie für leistbaren und nach&shy;haltigen Wohn&shy;raum.": {
+   "it": "Alto Adige: il Fondo europeo di sviluppo regionale mette a disposizione circa 246 milioni di euro, tra l'altro per ricerca e innovazione e per alloggi sostenibili a prezzi accessibili.",
+   "en": "South Tyrol: the European Regional Development Fund provides around €246 million, among other things for research and innovation and for affordable, sustainable housing."
+  },
+  "Landes&shy;beiträge Energie": {
+   "it": "Contributi provinciali energia",
+   "en": "Provincial energy grants"
+  },
+  "Südtirol: Beiträge für Energie&shy;effizienz und erneuerbare Energie, z.&nbsp;B. 60&nbsp;% für Wärme&shy;pumpen mit Photo&shy;voltaik. Für Private, Unter&shy;nehmen, Verwaltungen und gemein&shy;nützige Körper&shy;schaften.": {
+   "it": "Alto Adige: contributi per efficienza energetica ed energie rinnovabili, ad es. il 60&nbsp;% per pompe di calore con fotovoltaico. Per privati, imprese, amministrazioni ed enti senza scopo di lucro.",
+   "en": "South Tyrol: grants for energy efficiency and renewable energy, e.g. 60% for heat pumps with photovoltaics. For private individuals, companies, public bodies and non-profit organisations."
+  },
+  "Italien: Der staatliche GSE fördert Energie&shy;effizienz und Wärme aus erneuerbaren Quellen in der Regel mit bis zu 65&nbsp;% – für Private, Unter&shy;nehmen und öffentliche Verwaltungen.": {
+   "it": "Italia: il GSE, ente statale, incentiva efficienza energetica e calore da fonti rinnovabili, di norma fino al 65&nbsp;% – per privati, imprese e pubbliche amministrazioni.",
+   "en": "Italy: the state-owned GSE supports energy efficiency and heat from renewable sources, usually with up to 65% – for private individuals, companies and public administrations."
+  },
+  "Förderprogramme für ein Projekt in Südtirol und Italien: Interreg Italien-Österreich, EFRE Südtirol, Landesbeiträge Energie und Conto Termico.": {
+   "it": "Programmi di finanziamento per un progetto in Alto Adige e in Italia: Interreg Italia-Austria, FESR Alto Adige, contributi provinciali per l'energia e Conto Termico.",
+   "en": "Funding programmes for a project in South Tyrol and Italy: Interreg Italy-Austria, ERDF South Tyrol, provincial energy grants and Conto Termico."
+  },
+  "Förderung Italien – Green Living": {
+   "it": "Finanziamenti Italia – Green Living",
+   "en": "Funding Italy – Green Living"
+  },
+  "Quelle": {
+   "it": "Fonte",
+   "en": "Source"
+  }
+ },
+ "page1_blockquote": {
+  "it": "<p><strong>L'inquinamento ambientale e il livello di biodiversità sono collegati alla diffusione e alla mortalità del COVID-19? Un'analisi globale di quattro mesi. Settembre 2020.</strong></p><p><span style=\"font-size: 1.09rem;\"><strong>Risultato:</strong> Come altre grandi epidemie note, quali Ebola o SARS, la comparsa del COVID-19 dipende dalle crisi del clima e della biodiversità. Vi sono indicazioni che la salute umana sia strettamente legata all'intervento dell'uomo nel mondo naturale (Seymour, 2016; Thompson Coon et al., 2011). La nostra ricerca si è concentrata sulla combinazione di fattori ambientali, di biodiversità e degli ecosistemi con la diffusione e la mortalità del COVID-19 tra il 21 gennaio e il 18 maggio 2020, tenendo conto di diversi fattori sociodemografici, del distanziamento sociale e di fattori a livello di reddito distrettuale.</span></p><p><span style=\"font-size: 1.09rem;\"><strong>Primo,</strong> il grado di diversità biologica di un Paese influisce sulla diffusione della malattia.</span></p><p><span style=\"font-size: 1.09rem;\"><strong>Secondo,</strong> nei Paesi con temperature più elevate la diffusione del COVID-19 è stata forse minore.</span></p><p><span style=\"font-size: 1.09rem;\"><strong>Terzo,</strong> vi è stato un influsso diretto tra il grado di scarsa qualità dell'aria e la diffusione del COVID-19 e l'andamento della mortalità. In particolare, quanto maggiore è l'esposizione all'inquinamento dell'aria negli ambienti interni dovuto all'uso domestico di combustibili solidi, tanto maggiore è l'influsso sia sulla diffusione del COVID-19 sia sulla mortalità.</span></p><p><span style=\"font-size: 1.09rem;\"><strong>Quarto:</strong> la scarsa qualità dell'aria influisce costantemente sulla diffusione della malattia e sulla mortalità.</span></p><p><span style=\"font-size: 1.09rem;\"><strong>Quinto,</strong> come mostrano i casi di studio delle città, la trasmissione del COVID-19 aumenta, con un ritardo di 14 giorni, a causa dell'ozono a livello del suolo e dei valori di polveri sottili PM10 nell'atmosfera.</span></p><p><span style=\"font-size: 1.09rem;\">La comparsa del COVID-19 è fortemente correlata alla perdita di biodiversità (OMS, 2017). Le prove crescenti del legame tra questa nuova malattia e il declino della diversità biologica richiedono un'attenzione urgente (Lorentzen et al., 2020).</span></p><p><span style=\"font-size: 1.09rem;\">In un ecosistema con maggiore biodiversità una rapida diffusione dell'agente patogeno è più difficile. La perdita di biodiversità può influenzare la trasmissione delle malattie infettive (Keesing et al., 2006) e offre un'opportunità per l'evoluzione dei virus (Keesing et al., 2010). I ricercatori hanno riferito che l'alterazione degli ecosistemi naturali aumenta i salti di specie delle malattie, una delle cause principali di malattie umane trascurate, dimenticate e comparse solo di recente, finora sconosciute (Epstein et al., 2003).</span></p><p><a href=\"https://www.sciencedirect.com/science/article/pii/S0269749120370159\" style=\"font-size: 1.09rem; background-color: rgb(255, 255, 255);\" class=\"text-primary\" target=\"_blank\">Fonte</a></p>",
+  "en": "<p><strong>Are environmental pollution and the level of biodiversity linked to the spread and mortality of COVID-19? A four-month global analysis. September 2020.</strong></p><p><span style=\"font-size: 1.09rem;\"><strong>Result:</strong> Like other major known epidemics such as Ebola or SARS, the emergence of COVID-19 depends on the climate and biodiversity crises. There is evidence that human health is closely linked to human intervention in the natural world (Seymour, 2016; Thompson Coon et al., 2011). Our research focused on combining environmental, biodiversity and ecosystem factors with the spread and mortality of COVID-19 between 21 January and 18 May 2020, taking into account various sociodemographic factors, social distancing and factors at district income level.</span></p><p><span style=\"font-size: 1.09rem;\"><strong>First,</strong> a country's level of biological diversity has an influence on the spread of the disease.</span></p><p><span style=\"font-size: 1.09rem;\"><strong>Second,</strong> in countries with higher temperatures the spread of COVID-19 may have been lower.</span></p><p><span style=\"font-size: 1.09rem;\"><strong>Third,</strong> there was a direct influence between the degree of poor air quality and the spread of COVID-19 and the development of mortality. In particular, the higher the exposure to indoor air pollution from household use of solid fuels, the greater the influence on both the spread of COVID-19 and mortality.</span></p><p><span style=\"font-size: 1.09rem;\"><strong>Fourth:</strong> poor air quality consistently has an influence on the spread of the disease and on mortality.</span></p><p><span style=\"font-size: 1.09rem;\"><strong>Fifth,</strong> as shown in the city case studies, COVID-19 transmission increases, with a 14-day lag, as a result of ground-level ozone and atmospheric PM10 particulate levels.</span></p><p><span style=\"font-size: 1.09rem;\">The emergence of COVID-19 correlates strongly with the loss of biodiversity (WHO, 2017). The growing evidence for the link between this new disease and the decline in biological diversity demands urgent attention (Lorentzen et al., 2020).</span></p><p><span style=\"font-size: 1.09rem;\">In an ecosystem with more biodiversity, rapid spread of the pathogen is more difficult. The loss of biodiversity can affect the transmission of infectious diseases (Keesing et al., 2006) and offers an opportunity for viruses to evolve (Keesing et al., 2010). Researchers have reported that the disruption of natural ecosystems increases disease spillover, which is a major cause of neglected, forgotten and only recently emerged, unknown human diseases (Epstein et al., 2003).</span></p><p><a href=\"https://www.sciencedirect.com/science/article/pii/S0269749120370159\" style=\"font-size: 1.09rem; background-color: rgb(255, 255, 255);\" class=\"text-primary\" target=\"_blank\">Source</a></p>"
+ }
+}
