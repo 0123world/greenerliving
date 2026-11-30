@@ -21,6 +21,18 @@ Stylesheets, Schriften, Skripte und Bilder liegen vollständig in diesem Reposit
 | `page11.html` | Förderung – Italien |
 | `page4.html` | Mitmachen |
 
+## Sprachen
+
+Die Website gibt es auf Deutsch (Hauptordner), Italienisch (`it/`) und Englisch (`en/`). Der Sprachumschalter steht rechts im Menü und führt immer zur gleichen Seite in der anderen Sprache.
+
+Die Seiten in `it/` und `en/` werden aus den deutschen Seiten erzeugt und nicht von Hand bearbeitet:
+
+1. Deutsche Seite im Hauptordner ändern.
+2. Übersetzung des geänderten Textes in `tools/translations.json` eintragen (deutscher Text → `it` / `en`).
+3. `python3 tools/build_translations.py` ausführen.
+
+Das Skript listet deutsche Texte auf, für die noch eine Übersetzung fehlt; sie bleiben bis dahin deutsch. Die Übersetzungen wurden maschinell erstellt und sollten von Muttersprachlern gegengelesen werden.
+
 ## Aufbau
 
 - `assets/css/mbr-additional.css` – Farben, Schriftgrößen und die Einstellungen der einzelnen Abschnitte, erzeugt aus `project.mobirise`
