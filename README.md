@@ -14,10 +14,11 @@ Stylesheets, Schriften, Skripte und Bilder liegen vollständig in diesem Reposit
 | `page6.html` | Inspirationen |
 | `page7.html` | Projekt |
 | `page5.html` | Partner |
-| `page1.html` | Bürgerforschung |
+| `page9.html` | Unsere Story |
+| `page8.html` | Bürgerforschung |
+| `page1.html` | Pandemieresilienz (verlinkt von der Seite Bürgerforschung) |
+| `page10.html` | Förderung |
 | `page4.html` | Mitmachen |
-| `page8.html` | Forschung (nicht im Menü verlinkt) |
-| `page9.html` | Unsere Story (nicht im Menü verlinkt) |
 
 ## Aufbau
 
