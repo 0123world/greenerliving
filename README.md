@@ -20,6 +20,7 @@ Stylesheets, Schriften, Skripte und Bilder liegen vollständig in diesem Reposit
 | `page10.html` | Förderung – Deutschland |
 | `page11.html` | Förderung – Italien |
 | `page4.html` | Mitmachen |
+| `page12.html` | Spenden (PayPal) |
 
 ## Sprachen
 

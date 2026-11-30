@@ -587,6 +587,30 @@
   "Quelle": {
    "it": "Fonte",
    "en": "Source"
+  },
+  "Spenden": {
+   "it": "Donazioni",
+   "en": "Donate"
+  },
+  "Jede Spende hilft uns, den Wald in die Stadt zu holen und die erste Zero CO2 KlimaWaldSiedlung zu verwirklichen.": {
+   "it": "Ogni donazione ci aiuta a portare il bosco in città e a realizzare il primo insediamento ClimaBosco a zero CO2.",
+   "en": "Every donation helps us bring the forest into the city and build the first zero-CO2 climate forest settlement."
+  },
+  "Die Zahlung läuft über PayPal. Den Betrag wählen Sie dort selbst.": {
+   "it": "Il pagamento avviene tramite PayPal. L'importo lo scegliete lì.",
+   "en": "Payment is handled by PayPal. You choose the amount there."
+  },
+  "Mit PayPal spenden": {
+   "it": "Dona con PayPal",
+   "en": "Donate with PayPal"
+  },
+  "Unterstützen Sie Green Living mit einer Spende über PayPal.": {
+   "it": "Sostenete Green Living con una donazione tramite PayPal.",
+   "en": "Support Green Living with a donation via PayPal."
+  },
+  "Spenden – Green Living": {
+   "it": "Donazioni – Green Living",
+   "en": "Donate – Green Living"
   }
  },
  "page1_blockquote": {
