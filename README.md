@@ -1,6 +1,6 @@
-# Green Living – Website
+# Greener Living – Website
 
-Statische Fassung der Website „Green Living – Wir holen den Wald in die Stadt“, die bisher mit Mobirise unter https://greenliving.mobirisesite.com veröffentlicht wurde.
+Statische Fassung der Website „Greener Living – Wir holen den Wald in die Stadt“, die bisher mit Mobirise unter https://greenliving.mobirisesite.com veröffentlicht wurde.
 
 Stylesheets, Schriften, Skripte und Bilder liegen vollständig in diesem Repository. Die Seiten laden nichts mehr von Mobirise- oder Google-Servern und laufen auf jedem beliebigen Webspace.
 
