@@ -3209,10 +3209,17 @@ section.lazy-placeholder:after {
 .cid-uH5pRd2SnX H1 {
   color: #149dcc;
 }
-@media (min-width: 1024px) and (max-width: 1099px) {
+@media (min-width: 1024px) and (max-width: 1199px) {
   .cid-rWmyrerL4K .navbar-nav .nav-link {
     margin-left: 0.2rem !important;
     margin-right: 0.2rem !important;
     font-size: 0.85rem;
+  }
+}
+@media (min-width: 1024px) and (max-width: 1099px) {
+  .cid-rWmyrerL4K .navbar-nav .nav-link {
+    margin-left: 0.12rem !important;
+    margin-right: 0.12rem !important;
+    font-size: 0.78rem;
   }
 }

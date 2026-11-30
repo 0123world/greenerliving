@@ -14,9 +14,9 @@ TEXTS = DATA['texts']
 LANGS = {'de': 'Deutsch', 'it': 'Italiano', 'en': 'English'}
 LABEL = {'de': 'Sprache', 'it': 'Lingua', 'en': 'Language'}
 # Namen, Marken und Adressen, die absichtlich nicht übersetzt werden
-KEEP = re.compile(r'^(Green Living|Partner|Mobirise|LinaHAUS|BioLogik Systems|Horizon Europe|LIFE|'
+KEEP = re.compile(r'^(Greener Living|Partner|Mobirise|LinaHAUS|BioLogik Systems|Horizon Europe|LIFE|'
                   r'European Social Fund Plus|Tiny Forests|Food Forest|Community Building|Conto Termico 3\.0|'
-                  r'Previous|Next|E-mail:?|.*@.*|"Nature is.*|Henry Thoreau.*|Partner – Green Living|'
+                  r'Previous|Next|E-mail:?|.*@.*|"Nature is.*|Henry Thoreau.*|Partner – Greener Living|'
                   r'[A-ZÄÖÜ][\wäöüé.]+( [A-ZÄÖÜ][\wäöü]+){1,2}(, Düsseldorf)?)$')
 EXTERNAL = {'en': {
     'https://sensor.community/de/': 'https://sensor.community/en/',
