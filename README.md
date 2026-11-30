@@ -17,7 +17,8 @@ Stylesheets, Schriften, Skripte und Bilder liegen vollständig in diesem Reposit
 | `page9.html` | Unsere Story |
 | `page8.html` | Bürgerforschung |
 | `page1.html` | Pandemieresilienz (verlinkt von der Seite Bürgerforschung) |
-| `page10.html` | Förderung |
+| `page10.html` | Förderung – Deutschland |
+| `page11.html` | Förderung – Italien |
 | `page4.html` | Mitmachen |
 
 ## Aufbau
